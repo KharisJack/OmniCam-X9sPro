@@ -1,0 +1,6 @@
+id=x9camera_retro
+name=相机 Retro/CCD 参数固化
+version=v1.1
+versionCode=2
+author=Eta
+description=把原先运行时 bind mount 的相机补丁固化为开机自动挂载：/odm/etc/camera 的 basictone、meishe_lut、apk_resources、camera_unit_config 与 feature_config；开机后自动把 POP 端资源（setting_Retro、pld_watermark、apk_resources）部署进相机 App 的 files/pop_port。卸载即恢复原厂。

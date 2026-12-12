@@ -1,0 +1,3114 @@
+{
+ "camera": {
+  "HdrTransformPreview": {
+   "kind": "class",
+   "class": "sg.g"
+  },
+  "HdrTransformPreview.tolerance": {
+   "kind": "field",
+   "class": "sg.g",
+   "name": "f0"
+  },
+  "BaseMode": {
+   "kind": "class",
+   "class": "com.oplus.camera.module.BaseMode"
+  },
+  "FilterProcessParameter.setFilterName": {
+   "kind": "method",
+   "class": "com.oplus.ocs.camera.ipuapi.process.filter.entity.FilterProcessParameter",
+   "name": "setFilterName",
+   "proto": "(Ljava/lang/String;)V"
+  },
+  "FilterProcessParameter.setColorTemperature": {
+   "kind": "method",
+   "class": "com.oplus.ocs.camera.ipuapi.process.filter.entity.FilterProcessParameter",
+   "name": "setColorTemperature",
+   "proto": "(F)V"
+  },
+  "GrMode": {
+   "kind": "class",
+   "class": "im.m"
+  },
+  "ModeItem": {
+   "kind": "class",
+   "class": "qp.f"
+  },
+  "ProMode": {
+   "kind": "class",
+   "class": "im.w0"
+  },
+  "PhotoMode": {
+   "kind": "class",
+   "class": "im.b0"
+  },
+  "Mode.modeId": {
+   "kind": "method",
+   "class": "com.oplus.camera.module.BaseMode",
+   "name": "I9",
+   "proto": "()I"
+  },
+  "PhotoMode.modeId": {
+   "kind": "method",
+   "class": "im.b0",
+   "name": "I9",
+   "proto": "()I"
+  },
+  "GrMode.modeId": {
+   "kind": "method",
+   "class": "im.m",
+   "name": "I9",
+   "proto": "()I"
+  },
+  "GrMode.zoomConfig": {
+   "kind": "method",
+   "class": "im.m",
+   "name": "C7",
+   "proto": "()Lgb/c;"
+  },
+  "ProMode.zoomConfig": {
+   "kind": "method",
+   "class": "im.w0",
+   "name": "C7",
+   "proto": "()Lgb/c;"
+  },
+  "GrMode.zoomDefault": {
+   "kind": "method",
+   "class": "im.m",
+   "name": "e6",
+   "proto": "()F"
+  },
+  "Mode.zoomDefault": {
+   "kind": "method",
+   "class": "com.oplus.camera.module.BaseMode",
+   "name": "e6",
+   "proto": "()F"
+  },
+  "ProMode.rawMenu": {
+   "kind": "method",
+   "class": "im.w0",
+   "name": "Qj",
+   "proto": "()V"
+  },
+  "GrMode.rawMenu": {
+   "kind": "method",
+   "class": "im.m",
+   "name": "Qj",
+   "proto": "()V"
+  },
+  "Mode.rawMenu": {
+   "kind": "method",
+   "class": "com.oplus.camera.module.BaseMode",
+   "name": "uj",
+   "proto": "()V"
+  },
+  "GrMode.baseRawMenu": {
+   "kind": "method",
+   "class": "im.m",
+   "name": "uj",
+   "proto": "()V"
+  },
+  "GrMode.menuSwitch": {
+   "kind": "method",
+   "class": "im.m",
+   "name": "O4",
+   "proto": "(Ljava/lang/String;)Z"
+  },
+  "ProMode.menuSwitch": {
+   "kind": "method",
+   "class": "im.w0",
+   "name": "O4",
+   "proto": "(Ljava/lang/String;)Z"
+  },
+  "PhotoMode.peakingMode": {
+   "kind": "method",
+   "class": "im.b0",
+   "name": "Cj",
+   "proto": "()Ljava/lang/String;"
+  },
+  "ProMode.peakingDrawn": {
+   "kind": "method",
+   "class": "im.w0",
+   "name": "qc",
+   "proto": "()Z"
+  },
+  "GrMode.photoRatio": {
+   "kind": "method",
+   "class": "im.m",
+   "name": "ma",
+   "proto": "()Ljava/lang/String;"
+  },
+  "GrMode.ratioOptions": {
+   "kind": "method",
+   "class": "im.m",
+   "name": "tj",
+   "proto": "()V"
+  },
+  "GrMode.captureStage": {
+   "kind": "method",
+   "class": "im.m",
+   "name": "Gg",
+   "proto": "(Lcom/oplus/camera/protocal/event/message/deviceProtocol/deviceControlRequest/EventMessageCaptureRequestStage;)V"
+  },
+  "CameraEntry.enter": {
+   "kind": "method",
+   "class": "com.oplus.camera.entry.CameraEntry",
+   "name": "p",
+   "proto": "(Ljava/lang/String;Lcom/oplus/camera/entry/CameraEntry$CameraType;)Z"
+  },
+  "Mode.setPreviewParameter": {
+   "kind": "method",
+   "class": "com.oplus.camera.module.BaseMode",
+   "name": "L7",
+   "proto": "(Lcom/oplus/ocs/camera/CameraParameter$PreviewKey;Ljava/io/Serializable;)V"
+  },
+  "Mode.setRequestKey": {
+   "kind": "method",
+   "class": "com.oplus.camera.module.BaseMode",
+   "name": "b",
+   "proto": "(Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;)V"
+  },
+  "SettingsUi.setOptions": {
+   "kind": "method",
+   "class": "io.a",
+   "name": "Yc",
+   "proto": "(Ljava/lang/String;[Ljava/lang/String;)V"
+  },
+  "SettingsUi.setOptionsImpl": [
+   {
+    "kind": "method",
+    "class": "mq.t",
+    "name": "Yc",
+    "proto": "(Ljava/lang/String;[Ljava/lang/String;)V"
+   },
+   {
+    "kind": "method",
+    "class": "sq.a",
+    "name": "Yc",
+    "proto": "(Ljava/lang/String;[Ljava/lang/String;)V"
+   }
+  ],
+  "ControlUi": {
+   "kind": "class",
+   "class": "np.t0"
+  },
+  "ControlUi.switchVisibility": {
+   "kind": "method",
+   "class": "np.t0",
+   "name": "Mb",
+   "proto": "(I)V"
+  },
+  "ControlUi.hideControls": {
+   "kind": "method",
+   "class": "np.t0",
+   "name": "ph",
+   "proto": "(Z)V"
+  },
+  "ControlUi.mainShutterAnimated": {
+   "kind": "method",
+   "class": "np.t0",
+   "name": "Vh",
+   "proto": "(IIILnp/x0;Landroid/view/animation/PathInterpolator;)V"
+  },
+  "ControlUi.thumbnailAnimated": {
+   "kind": "method",
+   "class": "np.t0",
+   "name": "gi",
+   "proto": "(IILandroid/view/animation/Interpolator;IZ)V"
+  },
+  "ControlUi.mainShutter": {
+   "kind": "method",
+   "class": "np.t0",
+   "name": "Uh",
+   "proto": "(II)V"
+  },
+  "ControlUi.thumbnail": {
+   "kind": "method",
+   "class": "np.t0",
+   "name": "lc",
+   "proto": "(II)V"
+  },
+  "ControlUi.sideButtonAnimated": {
+   "kind": "method",
+   "class": "np.t0",
+   "name": "ei",
+   "proto": "(IILcom/coui/appcompat/animation/c;I)V"
+  },
+  "ControlUi.switchCamera": {
+   "kind": "method",
+   "class": "np.t0",
+   "name": "za",
+   "proto": "(II)V"
+  },
+  "ControlUi.sideShutter": {
+   "kind": "method",
+   "class": "np.t0",
+   "name": "T4",
+   "proto": "(I)V"
+  },
+  "ControlUi.sideShutterEnabled": {
+   "kind": "method",
+   "class": "np.t0",
+   "name": "M4",
+   "proto": "(Z)V"
+  },
+  "ControlUi.sideShutterView": {
+   "kind": "field",
+   "class": "np.t0",
+   "name": "E0"
+  },
+  "GrViewManager": {
+   "kind": "class",
+   "class": "pg.a"
+  },
+  "GrHeadline.show": {
+   "kind": "method",
+   "class": "qg.k",
+   "name": "e",
+   "proto": "(Z)V"
+  },
+  "ModeTitle.show": {
+   "kind": "method",
+   "class": "op.i",
+   "name": "if",
+   "proto": "(I)V"
+  },
+  "ModeTitle.setTitle": {
+   "kind": "method",
+   "class": "op.i",
+   "name": "T3",
+   "proto": "(Ljava/lang/String;)V"
+  },
+  "ModeTitleUi.setTitle": {
+   "kind": "method",
+   "class": "np.t0",
+   "name": "T3",
+   "proto": "(Ljava/lang/String;)V"
+  },
+  "ModeTitleUi.showAction": {
+   "kind": "method",
+   "class": "np.l",
+   "name": "accept",
+   "proto": "(Ljava/lang/Object;)V"
+  },
+  "GrViewManager.immersiveButton": {
+   "kind": "method",
+   "class": "pg.a",
+   "name": "C2",
+   "proto": "(Z)V"
+  },
+  "FeatureManager": {
+   "kind": "class",
+   "class": "kb.w0"
+  },
+  "FeatureManager.of": {
+   "kind": "method",
+   "class": "kb.w0",
+   "name": "y",
+   "proto": "(Landroid/app/Activity;)Lkb/w0;"
+  },
+  "FeatureManager.captureParams": {
+   "kind": "method",
+   "class": "kb.w0",
+   "name": "m",
+   "proto": "()Lif/o;"
+  },
+  "CaptureParams": {
+   "kind": "class",
+   "class": "if.o"
+  },
+  "GrChips": {
+   "kind": "class",
+   "class": "lf.m"
+  },
+  "GrStylePanel": {
+   "kind": "class",
+   "class": "lf.e"
+  },
+  "GrStylePanel.view": {
+   "kind": "field",
+   "class": "lf.e",
+   "name": "e"
+  },
+  "Stats.setGrEffectParam": {
+   "kind": "method",
+   "class": "com.oplus.camera.statistics.events.group200.EventPortraitInCapture$EventCaptureDataBuilder",
+   "name": "setGrEffectParam",
+   "proto": "(Lo9/b;)Lcom/oplus/camera/statistics/events/group200/EventPortraitInCapture$EventCaptureDataBuilder;"
+  },
+  "CaptureParams.panel": {
+   "kind": "field",
+   "class": "if.o",
+   "name": "B0"
+  },
+  "CaptureParams.beforePreview": {
+   "kind": "method",
+   "class": "if.o",
+   "name": "G2",
+   "proto": "(Z)V"
+  },
+  "CaptureParams.view": {
+   "kind": "field",
+   "class": "if.o",
+   "name": "P"
+  },
+  "CaptureView.resetParameters": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.captureparam.view.CaptureParamView",
+   "name": "o2",
+   "proto": "(Z)V"
+  },
+  "CaptureView.animateParameters": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.captureparam.view.CaptureParamView",
+   "name": "i8",
+   "proto": "(Lcom/oplus/camera/util/i0;)V"
+  },
+  "CaptureParams.gearListener": {
+   "kind": "class",
+   "class": "com.oplus.camera.feature.aicomposition.view.l"
+  },
+  "CaptureParams.gearClick": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.aicomposition.view.l",
+   "name": "onClick",
+   "proto": "(Landroid/view/View;)V"
+  },
+  "CaptureView.proActive": {
+   "kind": "field",
+   "class": "com.oplus.camera.feature.captureparam.view.CaptureParamView",
+   "name": "k"
+  },
+  "CaptureView.parameterPanel": {
+   "kind": "field",
+   "class": "com.oplus.camera.feature.captureparam.view.CaptureParamView",
+   "name": "f"
+  },
+  "ProPanel": {
+   "kind": "class",
+   "class": "gf.e0"
+  },
+  "CaptureView.resetOnPreview": {
+   "kind": "field",
+   "class": "com.oplus.camera.feature.captureparam.view.CaptureParamView",
+   "name": "p"
+  },
+  "PresetUi.showMenu": {
+   "kind": "method",
+   "class": "z3.a",
+   "name": "onClick",
+   "proto": "(Landroid/view/View;)V"
+  },
+  "Keys.masterPreset": [
+   {
+    "kind": "class",
+    "class": "r9.f",
+    "name": "",
+    "proto": ""
+   }
+  ],
+  "CaptureParams.restoreEffects": {
+   "kind": "method",
+   "class": "if.o",
+   "name": "z3",
+   "proto": "()V"
+  },
+  "CaptureParams.onModeSwitch": {
+   "kind": "method",
+   "class": "if.o",
+   "name": "V1",
+   "proto": "(Lcom/oplus/camera/protocal/event/message/modeProtocol/EventMessageModeSwitcherStage;)V"
+  },
+  "CaptureParams.releasePanel": {
+   "kind": "method",
+   "class": "if.o",
+   "name": "W3",
+   "proto": "()V"
+  },
+  "CaptureParams.menuClick": {
+   "kind": "method",
+   "class": "if.o",
+   "name": "F2",
+   "proto": "(Ljava/lang/String;Ljava/lang/String;Z)V"
+  },
+  "FeaturePresenter": {
+   "kind": "class",
+   "class": "oc.u"
+  },
+  "FeatureKeys": {
+   "kind": "class",
+   "class": "com.oplus.camera.eg$c"
+  },
+  "FeaturePresenter.feature": {
+   "kind": "method",
+   "class": "oc.u",
+   "name": "i1",
+   "proto": "(Ljava/lang/String;Lcom/oplus/camera/eg$b;Ljava/lang/Object;)Ljava/lang/Object;"
+  },
+  "FeaturePresenter.resetState": {
+   "kind": "method",
+   "class": "oc.u",
+   "name": "z2",
+   "proto": "()V"
+  },
+  "GrSupport": {
+   "kind": "class",
+   "class": "ma.t0"
+  },
+  "GrSupport.supported": {
+   "kind": "method",
+   "class": "ma.t0",
+   "name": "U",
+   "proto": "()Z"
+  },
+  "HighPixelMode": {
+   "kind": "class",
+   "class": "im.j0"
+  },
+  "FilterModes.isFilterMode": [
+   {
+    "kind": "method",
+    "class": "oc.b",
+    "name": "a",
+    "proto": "(Ljava/lang/String;)Z"
+   },
+   {
+    "kind": "method",
+    "class": "com.oplus.camera.statistics.DcsUtil",
+    "name": "isCaptureModeType",
+    "proto": "(Ljava/lang/String;)Z"
+   }
+  ],
+  "BeautyModel": {
+   "kind": "class",
+   "class": "qe.f"
+  },
+  "PalettePreview": {
+   "kind": "class",
+   "class": "sg.g"
+  },
+  "PalettePreview.request": {
+   "kind": "field",
+   "class": "sg.g",
+   "name": "l"
+  },
+  "Mode.needBasicToneLut": {
+   "kind": "method",
+   "class": "gm.a3",
+   "name": "p2",
+   "proto": "()Z"
+  },
+  "Lut3dData.paletteMode": {
+   "kind": "method",
+   "class": "ma.t0",
+   "name": "i0",
+   "proto": "(Ljava/lang/String;)Z"
+  },
+  "Mode.afMode": {
+   "kind": "method",
+   "class": "com.oplus.camera.module.BaseMode",
+   "name": "z4",
+   "proto": "()I"
+  },
+  "StageRequest.putBundle": {
+   "kind": "method",
+   "class": "fb.w$e",
+   "name": "i",
+   "proto": "(Lcom/oplus/ocs/camera/CameraParameter$PreviewKey;Landroid/os/Bundle;)V"
+  },
+  "ZoomValues": {
+   "kind": "class",
+   "class": "nl.f"
+  },
+  "ZoomValues.forMode": {
+   "kind": "method",
+   "class": "nl.f",
+   "name": "m",
+   "proto": "(Ljava/lang/String;)Ljava/util/List;"
+  },
+  "ZoomValues.parseWide": {
+   "kind": "method",
+   "class": "nl.f",
+   "name": "n",
+   "proto": "(Ljava/util/List;)Ljava/util/List;"
+  },
+  "CameraConfig.list": {
+   "kind": "method",
+   "class": "com.oplus.camera.configure.CameraConfig",
+   "name": "u",
+   "proto": "(Ljava/lang/String;)Ljava/util/List;"
+  },
+  "FocalLength": {
+   "kind": "class",
+   "class": "nl.h"
+  },
+  "FocalLength.millimetres": {
+   "kind": "method",
+   "class": "nl.h",
+   "name": "b",
+   "proto": "(F)F"
+  },
+  "ZoomUi": {
+   "kind": "class",
+   "class": "com.oplus.camera.feature.zoom.ui.h2"
+  },
+  "ZoomUi.setUnit": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.zoom.ui.h2",
+   "name": "p0",
+   "proto": "(Ljava/lang/String;Z)V"
+  },
+  "Zoom.relabel": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar",
+   "name": "Xg",
+   "proto": "()V"
+  },
+  "Zoom.setZoom": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar",
+   "name": "Vg",
+   "proto": "(FZ)V"
+  },
+  "Zoom.formatZoom": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar",
+   "name": "R5",
+   "proto": "(F)Ljava/lang/String;"
+  },
+  "Zoom.hideLabels": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar",
+   "name": "Ug",
+   "proto": "()V"
+  },
+  "Zoom.chipIndex": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar",
+   "name": "Ka",
+   "proto": "(F)I"
+  },
+  "Zoom.labelText": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar",
+   "name": "pb",
+   "proto": "(Ljava/lang/String;Z)Ljava/lang/String;"
+  },
+  "Zoom.unitText": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar",
+   "name": "rc",
+   "proto": "(Ljava/lang/String;Z)Ljava/lang/String;"
+  },
+  "Zoom.drawUnitText": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar",
+   "name": "u9",
+   "proto": "(FFLandroid/graphics/Canvas;Landroid/graphics/Paint;Ljava/lang/String;)V"
+  },
+  "Zoom.drawLabel": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar",
+   "name": "E9",
+   "proto": "(FFLandroid/graphics/Canvas;Landroid/graphics/Paint;Ljava/lang/String;)V"
+  },
+  "Zoom.drawLabelChecked": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar",
+   "name": "R8",
+   "proto": "(FFLandroid/graphics/Canvas;Landroid/graphics/Paint;Ljava/lang/String;)V"
+  },
+  "Zoom.drawText": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar",
+   "name": "wa",
+   "proto": "(Landroid/graphics/Canvas;Ljava/lang/String;FFFFFFFLandroid/graphics/Paint;)V"
+  },
+  "Zoom.drawChip": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar",
+   "name": "B7",
+   "proto": "(Landroid/graphics/Canvas;ZZZLjava/lang/String;IIFFZ)V"
+  },
+  "Zoom.drawIcon": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar",
+   "name": "E7",
+   "proto": "(Landroid/graphics/Canvas;Lcom/oplus/camera/feature/zoom/view/ZoomSeekBar$IconType;ZIIFFLjava/lang/String;FZ)V"
+  },
+  "Zoom.unitSuffix": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar",
+   "name": "getZoomUnitSuffix",
+   "proto": "()Ljava/lang/String;"
+  },
+  "Zoom.unit": {
+   "kind": "field",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar",
+   "name": "A5"
+  },
+  "Zoom.tapGesture": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar$h",
+   "name": "onSingleTapUp",
+   "proto": "(Landroid/view/MotionEvent;)Z"
+  },
+  "Zoom.stops": {
+   "kind": "field",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar",
+   "name": "H1"
+  },
+  "Zoom.chips": {
+   "kind": "field",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar",
+   "name": "O1"
+  },
+  "Zoom.iconBitmap": {
+   "kind": "field",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar",
+   "name": "G6"
+  },
+  "ZoomBase": {
+   "kind": "class",
+   "class": "xa.q"
+  },
+  "ZoomBase.labelAlpha": [
+   {
+    "kind": "field",
+    "class": "xa.q",
+    "name": "H0",
+    "proto": "I"
+   },
+   {
+    "kind": "field",
+    "class": "xa.q",
+    "name": "I0",
+    "proto": "I"
+   }
+  ],
+  "ZoomBase.labelVisible": {
+   "kind": "field",
+   "class": "xa.q",
+   "name": "C1"
+  },
+  "FilterPresenter": {
+   "kind": "class",
+   "class": "eg.x"
+  },
+  "FilterPresenter.rebuildVideo": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "U4",
+   "proto": "()V"
+  },
+  "FilterPresenter.select": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "x4",
+   "proto": "(I)V"
+  },
+  "FilterPresenter.previewRequest": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "G3",
+   "proto": "()Lcom/oplus/camera/filter/texturepreview/TexturePreviewRequest;"
+  },
+  "FilterPresenter.apply": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "u5",
+   "proto": "(IIII)V"
+  },
+  "FilterPresenter.captureRequest": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "Y1",
+   "proto": "(Lcom/oplus/camera/protocal/event/message/deviceProtocol/deviceControlRequest/EventMessageCaptureRequestStage;)Z"
+  },
+  "SoftLight.typesForMode": [
+   {
+    "kind": "method",
+    "class": "dg.c",
+    "name": "s",
+    "proto": "(ILjava/lang/String;)Ljava/util/List;"
+   },
+   {
+    "kind": "method",
+    "class": "dg.c",
+    "name": "u",
+    "proto": "(ILjava/lang/String;)Ljava/util/List;"
+   }
+  ],
+  "FilterPresenter.softLightIndex": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "w3",
+   "proto": "()I"
+  },
+  "FilterPresenter.styleIndex": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "h3",
+   "proto": "()I"
+  },
+  "FilterPresenter.groupIndex": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "j3",
+   "proto": "()I"
+  },
+  "FilterPresenter.videoIndex": {
+   "kind": "field",
+   "class": "eg.x",
+   "name": "D0"
+  },
+  "FeaturePresenter.modeName": {
+   "kind": "field",
+   "class": "oc.u",
+   "name": "q"
+  },
+  "FilterBeans": {
+   "kind": "class",
+   "class": "dg.c"
+  },
+  "FilterBeans.lists": [
+   {
+    "kind": "method",
+    "class": "dg.c",
+    "name": "r",
+    "proto": "(ILandroid/content/Context;Ljava/lang/String;Z)Ljava/util/ArrayList;"
+   },
+   {
+    "kind": "method",
+    "class": "dg.c",
+    "name": "k",
+    "proto": "(ILandroid/content/Context;Ldh/a;Ljava/lang/String;Z)Ljava/util/ArrayList;"
+   }
+  ],
+  "Card": {
+   "kind": "class",
+   "class": "gg.g"
+  },
+  "Card.isFilmCard": {
+   "kind": "method",
+   "class": "gg.g",
+   "name": "j",
+   "proto": "()Z"
+  },
+  "Card.layout": {
+   "kind": "method",
+   "class": "gg.g",
+   "name": "G",
+   "proto": "(Ljava/lang/String;)V"
+  },
+  "ModeUi.filterType": {
+   "kind": "method",
+   "class": "dh.a",
+   "name": "L4",
+   "proto": "()Ljava/lang/String;"
+  },
+  "ModeUi": {
+   "kind": "class",
+   "class": "dh.a"
+  },
+  "Card.mode": {
+   "kind": "field",
+   "class": "gg.g",
+   "name": "b"
+  },
+  "Card.labelBox": {
+   "kind": "field",
+   "class": "gg.g",
+   "name": "k"
+  },
+  "Shutter.keyEvent": {
+   "kind": "method",
+   "class": "np.b0",
+   "name": "get",
+   "proto": "()Ljava/lang/Object;"
+  },
+  "StageRequest": {
+   "kind": "class",
+   "class": "fb.w$e"
+  },
+  "StageRequest.put": {
+   "kind": "method",
+   "class": "fb.w$e",
+   "name": "e",
+   "proto": "(Lcom/oplus/ocs/camera/CameraParameter$PreviewKey;Ljava/lang/Object;)V"
+  },
+  "Stage.builder": {
+   "kind": "field",
+   "class": "com.oplus.camera.protocal.event.message.deviceProtocol.deviceControlRequest.EventMessageCaptureRequestStage",
+   "name": "D"
+  },
+  "EffectData": {
+   "kind": "class",
+   "class": "ff.b"
+  },
+  "EffectData.current": {
+   "kind": "method",
+   "class": "ff.b",
+   "name": "h",
+   "proto": "()Lq9/a;"
+  },
+  "Preset": {
+   "kind": "class",
+   "class": "q9.a"
+  },
+  "Preset.applyFilter": {
+   "kind": "method",
+   "class": "com.oplus.camera.common.utils.PresetDataUtil",
+   "name": "applyPresetFilter",
+   "proto": "(Lq9/a;Landroid/content/res/Resources;Ljava/util/List;Ljava/util/List;I)Z"
+  },
+  "Preset.toString": {
+   "kind": "method",
+   "class": "q9.a",
+   "name": "toString",
+   "proto": "()Ljava/lang/String;"
+  },
+  "Preset.filterName": {
+   "kind": "field",
+   "class": "q9.a",
+   "name": "c"
+  },
+  "PresetText": {
+   "kind": "class",
+   "class": "q9.a"
+  },
+  "EffectData.persist": {
+   "kind": "method",
+   "class": "ff.b",
+   "name": "c",
+   "proto": "()V"
+  },
+  "EffectData.add": {
+   "kind": "method",
+   "class": "ff.b",
+   "name": "b",
+   "proto": "(Lq9/a;)Lcom/oplus/camera/feature/captureparam/preset/PresetDataRepository$b;"
+  },
+  "EffectData.rebuild": {
+   "kind": "method",
+   "class": "ff.b",
+   "name": "a",
+   "proto": "(Ljava/util/List;Ljava/util/LinkedList;)V"
+  },
+  "EffectData.delete": {
+   "kind": "method",
+   "class": "ff.b",
+   "name": "e",
+   "proto": "(Ljava/lang/String;)V"
+  },
+  "EffectData.presets": {
+   "kind": "field",
+   "class": "ff.b",
+   "name": "c"
+  },
+  "FilterSource.types": {
+   "kind": "method",
+   "class": "if.o$d",
+   "name": "e",
+   "proto": "()Ljava/util/List;"
+  },
+  "FilterSource": {
+   "kind": "class",
+   "class": "if.o$d"
+  },
+  "DataKeys.prefs": {
+   "kind": "method",
+   "class": "androidx.preference.e",
+   "name": "H0",
+   "proto": "(Ljava/lang/Class;Ljava/lang/String;)Lcom/oplus/camera/data/DataKey;"
+  },
+  "DataKeys.cameraPrefs": {
+   "kind": "method",
+   "class": "androidx.preference.e",
+   "name": "I0",
+   "proto": "(Ljava/lang/Class;Ljava/lang/String;)Lcom/oplus/camera/data/DataKey;"
+  },
+  "Keys.grWatermark": [
+   {
+    "kind": "class",
+    "class": "r9.d",
+    "name": "",
+    "proto": ""
+   }
+  ],
+  "Keys.styleId": [
+   {
+    "kind": "class",
+    "class": "r9.d",
+    "name": "",
+    "proto": ""
+   }
+  ],
+  "Keys.snap": [
+   {
+    "kind": "class",
+    "class": "r9.e",
+    "name": "",
+    "proto": ""
+   }
+  ],
+  "Keys.flash": [
+   {
+    "kind": "class",
+    "class": "hd.a",
+    "name": "",
+    "proto": ""
+   }
+  ],
+  "Keys.presetIndex": [
+   {
+    "kind": "class",
+    "class": "r9.f",
+    "name": "",
+    "proto": ""
+   }
+  ],
+  "Keys.proAuto": [
+   {
+    "kind": "class",
+    "class": "r9.f",
+    "name": "",
+    "proto": ""
+   }
+  ],
+  "Keys.cameraMode": [
+   {
+    "kind": "class",
+    "class": "r9.e",
+    "name": "",
+    "proto": ""
+   }
+  ],
+  "Keys.photoRatio": [
+   {
+    "kind": "class",
+    "class": "ae.d",
+    "name": "",
+    "proto": ""
+   },
+   {
+    "kind": "class",
+    "class": "r9.e",
+    "name": "",
+    "proto": ""
+   }
+  ],
+  "DataManager.get": {
+   "kind": "method",
+   "class": "com.oplus.camera.data.DataManager",
+   "name": "c",
+   "proto": "(Lcom/oplus/camera/data/DataKey;)Ljava/lang/Object;"
+  },
+  "DataManager.getOr": {
+   "kind": "method",
+   "class": "com.oplus.camera.data.DataManager",
+   "name": "b",
+   "proto": "(Lcom/oplus/camera/data/DataKey;Ljava/lang/Object;)Ljava/lang/Object;"
+  },
+  "DataManager.remove": {
+   "kind": "method",
+   "class": "com.oplus.camera.data.DataManager",
+   "name": "f",
+   "proto": "(Lcom/oplus/camera/data/DataKey;)V"
+  },
+  "DataManager.put": {
+   "kind": "method",
+   "class": "com.oplus.camera.data.DataManager",
+   "name": "g",
+   "proto": "(Lcom/oplus/camera/data/DataKey;Ljava/lang/Object;)V"
+  },
+  "DataManager.putSync": {
+   "kind": "method",
+   "class": "com.oplus.camera.data.DataManager",
+   "name": "h",
+   "proto": "(Lcom/oplus/camera/data/DataKey;Ljava/lang/Object;Z)V"
+  },
+  "ModeSwitch.switch": {
+   "kind": "method",
+   "class": "kh.u1",
+   "name": "L3",
+   "proto": "(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V"
+  },
+  "SoundPlayer": {
+   "kind": "class",
+   "class": "pq.i"
+  },
+  "SoundPlayer.instance": {
+   "kind": "method",
+   "class": "pq.i",
+   "name": "d",
+   "proto": "()Lpq/i;"
+  },
+  "SoundPlayer.ringerWait": {
+   "kind": "method",
+   "class": "pq.i",
+   "name": "b",
+   "proto": "()V"
+  },
+  "SoundPlayer.refresh": {
+   "kind": "method",
+   "class": "pq.i",
+   "name": "l",
+   "proto": "(I)V"
+  },
+  "SoundPlayer.pools": [
+   {
+    "kind": "field",
+    "class": "pq.i",
+    "name": "c",
+    "proto": "Landroid/media/SoundPool;"
+   },
+   {
+    "kind": "field",
+    "class": "pq.i",
+    "name": "d",
+    "proto": "Landroid/media/SoundPool;"
+   }
+  ],
+  "CameraInfoCursor.modeName": {
+   "kind": "method",
+   "class": "com.oplus.camera.entry.CameraInfoCursor",
+   "name": "a",
+   "proto": "(I)Ljava/lang/String;"
+  },
+  "CameraEntry.parseIntentExtraInfo": {
+   "kind": "method",
+   "class": "com.oplus.camera.entry.CameraEntry",
+   "name": "t0",
+   "proto": "(Landroid/content/Intent;Landroid/os/Bundle;)V"
+  },
+  "PldPath": {
+   "kind": "class",
+   "class": "n9.a$a"
+  },
+  "PldPath.dir": {
+   "kind": "field",
+   "class": "n9.a$a",
+   "name": "i"
+  },
+  "ApkResources": {
+   "kind": "class",
+   "class": "com.oplus.camera.util.o0"
+  },
+  "ApkResources.uri": {
+   "kind": "method",
+   "class": "com.oplus.camera.util.o0",
+   "name": "a",
+   "proto": "(Ljava/lang/String;Ljava/lang/String;)Landroid/net/Uri;"
+  },
+  "FilterNames": {
+   "kind": "class",
+   "class": "if.o$d"
+  },
+  "FilterNames.nameAt": {
+   "kind": "method",
+   "class": "if.o$d",
+   "name": "c",
+   "proto": "(I)Ljava/lang/String;"
+  },
+  "FilterNames.types": {
+   "kind": "method",
+   "class": "if.o$d",
+   "name": "e",
+   "proto": "()Ljava/util/List;"
+  },
+  "MarketName.name": {
+   "kind": "method",
+   "class": "gt.d",
+   "name": "c",
+   "proto": "()Ljava/lang/String;"
+  },
+  "MarketName.enName": {
+   "kind": "method",
+   "class": "gt.d",
+   "name": "d",
+   "proto": "()Ljava/lang/String;"
+  },
+  "WatermarkStyles.load": {
+   "kind": "method",
+   "class": "fl.j",
+   "name": "H",
+   "proto": "(Ljava/lang/String;Ljava/lang/String;JZ)Lorg/json/JSONObject;"
+  },
+  "WatermarkStyles": {
+   "kind": "class",
+   "class": "fl.j"
+  },
+  "WatermarkStyles.saved": {
+   "kind": "method",
+   "class": "fl.j",
+   "name": "E",
+   "proto": "(Ljava/lang/String;)Lorg/json/JSONObject;"
+  },
+  "WatermarkEditor.receive": {
+   "kind": "method",
+   "class": "com.oplus.camera.setting.CameraSettingActivityFragment$g",
+   "name": "onReceive",
+   "proto": "(Landroid/content/Context;Landroid/content/Intent;)V"
+  },
+  "WatermarkEditor.copy": {
+   "kind": "method",
+   "class": "com.oplus.camera.setting.d1",
+   "name": "run",
+   "proto": "()V"
+  },
+  "WatermarkYuv.bundle": {
+   "kind": "method",
+   "class": "fl.j",
+   "name": "k",
+   "proto": "(I)Landroid/os/Bundle;"
+  },
+  "Preference.assignment": {
+   "kind": "method",
+   "class": "com.coui.appcompat.preference.COUIPreference",
+   "name": "i0",
+   "proto": "(Ljava/lang/CharSequence;)V"
+  },
+  "WatermarkModel.isOpen": {
+   "kind": "method",
+   "class": "el.e",
+   "name": "n",
+   "proto": "(ZZLjava/lang/String;JLjava/lang/String;[Z)Z"
+  },
+  "WatermarkMenu.click": {
+   "kind": "method",
+   "class": "fq.a",
+   "name": "onClick",
+   "proto": "(Landroid/view/View;)V"
+  },
+  "WatermarkMenu.render": {
+   "kind": "method",
+   "class": "fq.a",
+   "name": "y0",
+   "proto": "()V"
+  },
+  "WatermarkMenu.key": {
+   "kind": "method",
+   "class": "mq.g",
+   "name": "s",
+   "proto": "()Ljava/lang/String;"
+  },
+  "WatermarkModel.styleNormal": {
+   "kind": "method",
+   "class": "el.e",
+   "name": "f",
+   "proto": "(Ljava/lang/String;)Z"
+  },
+  "Lut3d.load": {
+   "kind": "method",
+   "class": "com.oplus.camera.common.utils.Lut3dDataManager",
+   "name": "f",
+   "proto": "(IILjava/lang/String;)Z"
+  },
+  "Lut3d.release": {
+   "kind": "method",
+   "class": "com.oplus.camera.common.utils.Lut3dDataManager",
+   "name": "l",
+   "proto": "(Z)V"
+  },
+  "Lut3d.update": {
+   "kind": "method",
+   "class": "com.oplus.camera.common.utils.Lut3dDataManager",
+   "name": "p",
+   "proto": "()V"
+  },
+  "GlBasicTone.apply": {
+   "kind": "method",
+   "class": "com.oplus.camera.common.gl.c0",
+   "name": "b",
+   "proto": "(ILcom/oplus/camera/common/gl/d1;)V"
+  },
+  "Lut3d.upload": {
+   "kind": "method",
+   "class": "com.oplus.camera.common.gl.y0",
+   "name": "H",
+   "proto": "([F)V"
+  },
+  "Lut3dData.vigSwitch": {
+   "kind": "method",
+   "class": "com.oplus.camera.common.utils.Lut3dDataManager",
+   "name": "g",
+   "proto": "()I"
+  },
+  "AiCompositionHelper": {
+   "kind": "class",
+   "class": "com.oplus.ocs.camera.OplusAICompositionHelper"
+  },
+  "AiCompositionHelper.feed": {
+   "kind": "method",
+   "class": "zb.u",
+   "name": "g",
+   "proto": "(Landroid/hardware/HardwareBuffer;Landroid/hardware/HardwareBuffer;Landroid/hardware/HardwareBuffer;JJFLzb/u$a;IIII)V"
+  },
+  "LivePhoto.autoOn": {
+   "kind": "method",
+   "class": "kh.u1",
+   "name": "K2",
+   "proto": "(Lcom/oplus/camera/data/DataKey;)Z"
+  },
+  "HardwareBufferUtils.copyToBitmap": {
+   "kind": "method",
+   "class": "com.oplus.camera.common.utils.HardwareBufferUtils",
+   "name": "copyHardwareBufferToBitmap",
+   "proto": "(Landroid/hardware/HardwareBuffer;Landroid/graphics/Bitmap;)V"
+  },
+  "StageRequest.pictureCallback": {
+   "kind": "method",
+   "class": "fb.w$f",
+   "name": "f",
+   "proto": "(Lcom/oplus/camera/aps/service/ApsService$CameraPictureCallbackImpl;)V"
+  },
+  "StageRequestType": {
+   "kind": "class",
+   "class": "fb.w$f"
+  },
+  "Stage.request": {
+   "kind": "field",
+   "class": "com.oplus.camera.protocal.event.message.deviceProtocol.deviceControlRequest.EventMessageCaptureRequestStage",
+   "name": "C"
+  },
+  "ModeSwitchStage.stage": {
+   "kind": "field",
+   "class": "com.oplus.camera.protocal.event.message.modeProtocol.EventMessageModeSwitcherStage",
+   "name": "b"
+  },
+  "ModeSwitchStage.toMode": {
+   "kind": "field",
+   "class": "com.oplus.camera.protocal.event.message.modeProtocol.EventMessageModeSwitcherStage",
+   "name": "e"
+  },
+  "Zoom.labelBitmap": {
+   "kind": "field",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar",
+   "name": "I6"
+  },
+  "ZoomUi.bar": {
+   "kind": "field",
+   "class": "com.oplus.camera.feature.zoom.ui.h2",
+   "name": "Z"
+  },
+  "Card.texts": [
+   {
+    "kind": "field",
+    "class": "gg.g",
+    "name": "h",
+    "proto": "Lcom/oplus/camera/common/view/StrokeTextView;"
+   },
+   {
+    "kind": "field",
+    "class": "gg.g",
+    "name": "i",
+    "proto": "Lcom/oplus/camera/common/view/StrokeTextView;"
+   }
+  ],
+  "SoundPlayer.refreshedInts": [
+   {
+    "kind": "field",
+    "class": "pq.i",
+    "name": "D",
+    "proto": "I"
+   },
+   {
+    "kind": "field",
+    "class": "pq.i",
+    "name": "E",
+    "proto": "I"
+   }
+  ],
+  "BitmapUtil.cropCenterByScale": {
+   "kind": "method",
+   "class": "ma.b0",
+   "name": "i",
+   "proto": "(Landroid/graphics/Bitmap;FF)Landroid/graphics/Bitmap;"
+  },
+  "Storage.updateImage": {
+   "kind": "method",
+   "class": "kn.p",
+   "name": "Z",
+   "proto": "(Lcom/oplus/camera/picturestore/CameraPicture;Landroid/content/ContentValues;)Lcom/oplus/camera/picturestore/CameraPicture;"
+  },
+  "XpanPresenter": {
+   "kind": "class",
+   "class": "gl.f"
+  },
+  "XpanPresenter.requestCaptureOrigin": {
+   "kind": "method",
+   "class": "gl.f",
+   "name": "F1",
+   "proto": "(Lcom/oplus/camera/protocal/event/message/deviceProtocol/deviceControlRequest/EventMessageCaptureRequestStage;)V"
+  },
+  "Mode.heicCodecFormat": {
+   "kind": "method",
+   "class": "com.oplus.camera.module.BaseMode",
+   "name": "W1",
+   "proto": "()Ljava/lang/String;"
+  },
+  "XpanMaskDrawer": {
+   "kind": "class",
+   "class": "jl.j"
+  },
+  "XpanMaskDrawer.releaseTexture": {
+   "kind": "method",
+   "class": "jl.j",
+   "name": "n",
+   "proto": "()V"
+  },
+  "Storage.updateQuick": {
+   "kind": "method",
+   "class": "kn.p",
+   "name": "c0",
+   "proto": "(Lcom/oplus/camera/picturestore/CameraPicture;)V"
+  },
+  "EffectMenu": {
+   "kind": "class",
+   "class": "lf.y0"
+  },
+  "EffectMenuBase": {
+   "kind": "class",
+   "class": "lf.e"
+  },
+  "EffectMenuBase.items": {
+   "kind": "field",
+   "class": "lf.e",
+   "name": "w"
+  },
+  "EffectMenuBase.restore": {
+   "kind": "method",
+   "class": "lf.e",
+   "name": "u0",
+   "proto": "(IZ)V"
+  },
+  "EffectMenuBase.report": {
+   "kind": "method",
+   "class": "lf.e",
+   "name": "P0",
+   "proto": "(Lcom/oplus/camera/data/DataKey;)V"
+  },
+  "EffectMenuBase.hideSeekBar": {
+   "kind": "method",
+   "class": "lf.e",
+   "name": "K",
+   "proto": "(Z)V"
+  },
+  "EffectMenuBase.refreshItem": {
+   "kind": "method",
+   "class": "lf.e",
+   "name": "m2",
+   "proto": "(I)V"
+  },
+  "EffectMenuBase.refreshReset": {
+   "kind": "method",
+   "class": "lf.e",
+   "name": "n2",
+   "proto": "(Z)V"
+  },
+  "EffectMenu.dispatch": {
+   "kind": "method",
+   "class": "if.o$b",
+   "name": "a",
+   "proto": "(ILcom/oplus/camera/data/DataKey;)V"
+  },
+  "EffectItem.key": {
+   "kind": "field",
+   "class": "lf.p0",
+   "name": "g"
+  },
+  "EffectItem": {
+   "kind": "class",
+   "class": "lf.p0"
+  },
+  "EffectItem.value": {
+   "kind": "field",
+   "class": "lf.p0",
+   "name": "e"
+  },
+  "EffectMenu.bipolar": {
+   "kind": "method",
+   "class": "lf.y0",
+   "name": "X2",
+   "proto": "(I)Z"
+  },
+  "EffectContainer": {
+   "kind": "class",
+   "class": "lf.m0"
+  },
+  "EffectContainer.updateBounds": {
+   "kind": "method",
+   "class": "lf.m0",
+   "name": "g",
+   "proto": "()V"
+  },
+  "EffectItemView": {
+   "kind": "class",
+   "class": "lf.m0$c"
+  },
+  "EffectItemView.onClick": {
+   "kind": "method",
+   "class": "lf.m0$c",
+   "name": "onClick",
+   "proto": "(Landroid/view/View;)V"
+  },
+  "EffectItemView.item": {
+   "kind": "field",
+   "class": "lf.m0$c",
+   "name": "h"
+  },
+  "EffectItemView.bind": {
+   "kind": "method",
+   "class": "lf.m0$c",
+   "name": "c",
+   "proto": "(ZZ)V"
+  },
+  "EffectItemView.name": {
+   "kind": "field",
+   "class": "lf.m0$c",
+   "name": "e"
+  },
+  "EffectItemView.icon": {
+   "kind": "field",
+   "class": "lf.m0$c",
+   "name": "d"
+  },
+  "EffectValueView": {
+   "kind": "class",
+   "class": "lf.m0$f"
+  },
+  "EffectValueView.bind": {
+   "kind": "method",
+   "class": "lf.m0$f",
+   "name": "c",
+   "proto": "(ZZ)V"
+  },
+  "EffectValueView.value": {
+   "kind": "field",
+   "class": "lf.m0$f",
+   "name": "l"
+  },
+  "Prefs.storage": {
+   "kind": "method",
+   "class": "bb.a",
+   "name": "a",
+   "proto": "()Ljava/lang/String;"
+  },
+  "Prefs.get": {
+   "kind": "method",
+   "class": "m0.c",
+   "name": "e",
+   "proto": "(Lcom/oplus/camera/data/DataKey;Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Object;)Ljava/lang/Object;"
+  },
+  "EffectMenuBase.seekBar": {
+   "kind": "field",
+   "class": "lf.e",
+   "name": "f"
+  },
+  "EffectMenu.refreshReset": {
+   "kind": "method",
+   "class": "lf.y0",
+   "name": "n2",
+   "proto": "(Z)V"
+  },
+  "EffectMenu.modified": {
+   "kind": "method",
+   "class": "lf.y0",
+   "name": "L",
+   "proto": "()Z"
+  },
+  "ScaleBar.setListener": {
+   "kind": "method",
+   "class": "com.oplus.camera.coui.seekbar.HSScaleBar",
+   "name": "setScaleBarValueChangeListener",
+   "proto": "(Lcom/oplus/camera/coui/seekbar/HSScaleBar$e;)V"
+  },
+  "ScaleBarListener": {
+   "kind": "class",
+   "class": "com.oplus.camera.coui.seekbar.HSScaleBar$e"
+  },
+  "ScaleBar.collapse": {
+   "kind": "method",
+   "class": "com.oplus.camera.coui.seekbar.HSScaleBar",
+   "name": "m",
+   "proto": "(Z)V"
+  },
+  "EffectContainer.select": {
+   "kind": "method",
+   "class": "lf.m0",
+   "name": "setSelectIndex",
+   "proto": "(I)V"
+  },
+  "FilterNames.presenter": {
+   "kind": "field",
+   "class": "if.o$d",
+   "name": "a"
+  },
+  "CaptureParams.filterIndex": {
+   "kind": "method",
+   "class": "if.o",
+   "name": "P2",
+   "proto": "()I"
+  },
+  "Prefs.put": {
+   "kind": "method",
+   "class": "m0.c",
+   "name": "s",
+   "proto": "(Lcom/oplus/camera/data/DataKey;Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Object;)V"
+  },
+  "EffectHost": {
+   "kind": "class",
+   "class": "if.o$f"
+  },
+  "EffectMenuBase.host": {
+   "kind": "field",
+   "class": "lf.e",
+   "name": "d"
+  },
+  "EffectMenu.showSeekBar": {
+   "kind": "method",
+   "class": "lf.y0",
+   "name": "B3",
+   "proto": "(ILandroid/animation/AnimatorListenerAdapter;)V"
+  },
+  "EffectMenu.hideSeekBar": {
+   "kind": "method",
+   "class": "lf.y0",
+   "name": "K",
+   "proto": "(Z)V"
+  },
+  "FilterSource.hideFilterUi": {
+   "kind": "method",
+   "class": "if.o$d",
+   "name": "g",
+   "proto": "()V"
+  },
+  "FilterSource.showFilterUi": {
+   "kind": "method",
+   "class": "if.o$d",
+   "name": "t",
+   "proto": "()V"
+  },
+  "Vibrate": {
+   "kind": "class",
+   "class": "v9.p"
+  },
+  "Vibrate.instance": {
+   "kind": "field",
+   "class": "v9.p$b",
+   "name": "a"
+  },
+  "Vibrate.play": {
+   "kind": "method",
+   "class": "v9.p",
+   "name": "h",
+   "proto": "(II)V"
+  },
+  "FilterMenu": {
+   "kind": "class",
+   "class": "com.oplus.camera.feature.filter.view.FilterEffectMenu"
+  },
+  "FilterMenu.show": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.filter.view.FilterEffectMenu",
+   "name": "Xa",
+   "proto": "(Ljava/lang/String;Z)V"
+  },
+  "FilterMenu.hideAnimated": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.filter.view.FilterEffectMenu",
+   "name": "V3",
+   "proto": "(Z)V"
+  },
+  "FilterPresenter.showMenu": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "d5",
+   "proto": "(Z)V"
+  },
+  "VideoMode.beautyBlocked": {
+   "kind": "method",
+   "class": "com.oplus.camera.module.a",
+   "name": "A7",
+   "proto": "()Z"
+  },
+  "VideoMode.beautyMenuAllowed": {
+   "kind": "method",
+   "class": "com.oplus.camera.module.a",
+   "name": "M",
+   "proto": "()Z"
+  },
+  "BeautyUi": {
+   "kind": "class",
+   "class": "te.c0"
+  },
+  "BeautyUi.openMenu": {
+   "kind": "method",
+   "class": "te.c0",
+   "name": "t",
+   "proto": "(IZZZ)V"
+  },
+  "EffectPanelUi.expand": {
+   "kind": "method",
+   "class": "vp.n0",
+   "name": "xg",
+   "proto": "(Ljava/lang/String;)V"
+  },
+  "EffectPanelUi": {
+   "kind": "class",
+   "class": "vp.n0"
+  },
+  "EffectPanelUi.collapse": {
+   "kind": "method",
+   "class": "vp.n0",
+   "name": "w6",
+   "proto": "(Ljava/lang/String;ZZ)V"
+  },
+  "EffectPanelBase": {
+   "kind": "class",
+   "class": "kp.k3"
+  },
+  "EffectPanelBase.revoke": {
+   "kind": "method",
+   "class": "kp.k3",
+   "name": "F8",
+   "proto": "(Lcom/oplus/camera/protocal/event/message/uiProtocol/RevokeMessage;)V"
+  },
+  "FilterMenu.setListener": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.filter.view.FilterEffectMenu",
+   "name": "setFilterEffectMenuListener",
+   "proto": "(Lcom/oplus/camera/feature/filter/view/FilterEffectMenu$g;)V"
+  },
+  "FilterMenuListener": {
+   "kind": "class",
+   "class": "com.oplus.camera.feature.filter.view.FilterEffectMenu$g"
+  },
+  "FilterStrip.setCallback": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.filter.view.d",
+   "name": "setScrollBarTextureViewCallback",
+   "proto": "(Lcom/oplus/camera/feature/filter/view/d$g;)V"
+  },
+  "FilterStrip": {
+   "kind": "class",
+   "class": "com.oplus.camera.feature.filter.view.d"
+  },
+  "FilterStrip.indexAt": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.filter.view.d",
+   "name": "c",
+   "proto": "(F)I"
+  },
+  "FilterMenu.strip": {
+   "kind": "field",
+   "class": "com.oplus.camera.feature.filter.view.FilterEffectMenu",
+   "name": "u1"
+  },
+  "FilterStripCallbackType": {
+   "kind": "class",
+   "class": "com.oplus.camera.feature.filter.view.d$g"
+  },
+  "FilterMenuListener.current": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.filter.view.FilterEffectMenu$g",
+   "name": "W",
+   "proto": "()I"
+  },
+  "FilterStripHost": {
+   "kind": "class",
+   "class": "gg.j"
+  },
+  "FilterStripHost.current": {
+   "kind": "method",
+   "class": "gg.j",
+   "name": "W",
+   "proto": "()I"
+  },
+  "FilterPresenter.reloadStrip": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "U2",
+   "proto": "()V"
+  },
+  "FilterPresenter.palette": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "d4",
+   "proto": "()Z"
+  },
+  "FilterPresenter.clampStyle": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "L2",
+   "proto": "(II)Z"
+  },
+  "FilterPresenter.storeStyle": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "v4",
+   "proto": "(I)V"
+  },
+  "StylePager": {
+   "kind": "class",
+   "class": "gg.g"
+  },
+  "FilterPresenter.pager": {
+   "kind": "field",
+   "class": "eg.x",
+   "name": "w1"
+  },
+  "StylePager.sync": {
+   "kind": "method",
+   "class": "gg.g",
+   "name": "o",
+   "proto": "(IIIZ)V"
+  },
+  "VideoMode.isSupport60Fps": {
+   "kind": "method",
+   "class": "sm.y0",
+   "name": "Hk",
+   "proto": "(Ljava/lang/String;Ljava/lang/String;)Z"
+  },
+  "Keys.masterVideoSize": [
+   {
+    "kind": "class",
+    "class": "oe.a",
+    "name": "",
+    "proto": ""
+   },
+   {
+    "kind": "class",
+    "class": "oc.u",
+    "name": "",
+    "proto": ""
+   },
+   {
+    "kind": "class",
+    "class": "r9.e",
+    "name": "",
+    "proto": ""
+   }
+  ],
+  "Keys.noneSatLens": [
+   {
+    "kind": "class",
+    "class": "xd.a",
+    "name": "",
+    "proto": ""
+   },
+   {
+    "kind": "class",
+    "class": "kl.c",
+    "name": "",
+    "proto": ""
+   },
+   {
+    "kind": "class",
+    "class": "r9.e",
+    "name": "",
+    "proto": ""
+   }
+  ],
+  "MasterVideoMode.zoomConfig": {
+   "kind": "method",
+   "class": "tm.e",
+   "name": "C7",
+   "proto": "()Lgb/c;"
+  },
+  "XpanMode.zoomConfig": {
+   "kind": "method",
+   "class": "im.b4",
+   "name": "C7",
+   "proto": "()Lgb/c;"
+  },
+  "VideoMode": {
+   "kind": "class",
+   "class": "com.oplus.camera.module.a"
+  },
+  "VideoMode.zoomConfig": {
+   "kind": "method",
+   "class": "com.oplus.camera.module.a",
+   "name": "C7",
+   "proto": "()Lgb/c;"
+  },
+  "ZoomConfig": {
+   "kind": "class",
+   "class": "gb.c"
+  },
+  "ZoomConfig.ultraTele": {
+   "kind": "field",
+   "class": "gb.c",
+   "name": "o"
+  },
+  "FeatureManager.filter": {
+   "kind": "method",
+   "class": "kb.w0",
+   "name": "r",
+   "proto": "()Leg/x;"
+  },
+  "TopLeftMenu.updateEv": {
+   "kind": "method",
+   "class": "com.oplus.camera.ui.newsetting.container.CameraMenuContainerTopLeft",
+   "name": "T",
+   "proto": "(Ljava/lang/String;)V"
+  },
+  "FilterPresenter.openSoftLight": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "E4",
+   "proto": "(Z)V"
+  },
+  "FilterMenu.setSoftLight": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.filter.view.FilterEffectMenu",
+   "name": "setIsSoftLight",
+   "proto": "(Z)V"
+  },
+  "FilterPresenter.softLightMenu": {
+   "kind": "field",
+   "class": "eg.x",
+   "name": "O0"
+  },
+  "PalettePreview.createEngine": {
+   "kind": "method",
+   "class": "sg.g",
+   "name": "createEngine",
+   "proto": "(Lcom/oplus/camera/filter/texturepreview/TexturePreviewRequest;)V"
+  },
+  "PalettePreview.prepare": {
+   "kind": "method",
+   "class": "sg.g",
+   "name": "prepareTextures",
+   "proto": "(Lcom/oplus/camera/common/gl/l;)V"
+  },
+  "ZoomBase.handler": {
+   "kind": "class",
+   "class": "xa.q$a"
+  },
+  "ZoomBase.handleMessage": {
+   "kind": "method",
+   "class": "xa.q$a",
+   "name": "handleMessage",
+   "proto": "(Landroid/os/Message;)V"
+  },
+  "Lut3d.cacheKey": [
+   {
+    "kind": "field",
+    "class": "com.oplus.camera.common.utils.Lut3dDataManager",
+    "name": "O",
+    "proto": "I"
+   },
+   {
+    "kind": "field",
+    "class": "com.oplus.camera.common.utils.Lut3dDataManager",
+    "name": "Q",
+    "proto": "I"
+   }
+  ],
+  "ScaleBar.refresh": {
+   "kind": "method",
+   "class": "com.oplus.camera.coui.seekbar.HSScaleBar",
+   "name": "l",
+   "proto": "()V"
+  },
+  "UiManager.moreMode": {
+   "kind": "method",
+   "class": "kp.f1",
+   "name": "gh",
+   "proto": "(Ljava/lang/String;Z)V"
+  },
+  "FilterPresenter.scrollNext": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "Q4",
+   "proto": "()V"
+  },
+  "Shutter.outsideCircleGradient": {
+   "kind": "method",
+   "class": "com.oplus.camera.control.MainShutterButton",
+   "name": "getOutsideCircleGradient",
+   "proto": "()Landroid/graphics/LinearGradient;"
+  },
+  "Shutter.outsideGradient": {
+   "kind": "field",
+   "class": "com.oplus.camera.control.MainShutterButton",
+   "name": "V4"
+  },
+  "ThreadManager.isMainThread": {
+   "kind": "method",
+   "class": "com.oplus.camera.common.thread.ThreadManager",
+   "name": "e",
+   "proto": "()Z"
+  },
+  "ThreadManager.runOnMain": {
+   "kind": "method",
+   "class": "com.oplus.camera.common.thread.ThreadManager",
+   "name": "m",
+   "proto": "(Ljava/lang/Runnable;)V"
+  },
+  "SoundPlayer.silence": {
+   "kind": "method",
+   "class": "pq.i",
+   "name": "t",
+   "proto": "(J)V"
+  },
+  "CameraPopup": {
+   "kind": "class",
+   "class": "com.oplus.camera.common.view.popupwindow.CameraPopupListWindow"
+  },
+  "CameraPopup.show": {
+   "kind": "method",
+   "class": "com.oplus.camera.common.view.popupwindow.CameraPopupListWindow",
+   "name": "s",
+   "proto": "(Landroid/view/View;II)V"
+  },
+  "CameraPopup.refresh": {
+   "kind": "method",
+   "class": "com.oplus.camera.common.view.popupwindow.CameraPopupListWindow",
+   "name": "b",
+   "proto": "()V"
+  },
+  "CameraPopup.dismiss": {
+   "kind": "method",
+   "class": "com.oplus.camera.common.view.popupwindow.CameraPopupListWindow",
+   "name": "i",
+   "proto": "()V"
+  },
+  "EffectData.initialized": {
+   "kind": "field",
+   "class": "ff.b",
+   "name": "d"
+  },
+  "FilterSource.nameIds": {
+   "kind": "method",
+   "class": "if.o$d",
+   "name": "d",
+   "proto": "()Ljava/util/List;"
+  },
+  "FilterSource.syncFilter": {
+   "kind": "method",
+   "class": "if.o$d",
+   "name": "u",
+   "proto": "()V"
+  },
+  "WatermarkCreator.create": {
+   "kind": "method",
+   "class": "com.oplus.ocs.ipu.watermark.masterwatermark.MasterWatermarkCreator",
+   "name": "createWatermarkBitmapHold",
+   "proto": "(Landroid/content/Context;Lct/g;)Lct/c;"
+  },
+  "WatermarkCreator.buildParams": {
+   "kind": "method",
+   "class": "com.oplus.ocs.ipu.watermark.masterwatermark.MasterWatermarkCreator",
+   "name": "buildParamsFromJson",
+   "proto": "(Landroid/content/Context;Lct/g;)Lcom/oplus/ocs/ipu/watermark/masterwatermark/MasterWatermarkCustomParams;"
+  },
+  "WatermarkCreator.isOverGeo": {
+   "kind": "method",
+   "class": "com.oplus.ocs.ipu.watermark.masterwatermark.MasterWatermarkCreator",
+   "name": "isOverGeographicalScope",
+   "proto": "(Lct/g;)Z"
+  },
+  "WatermarkHold": {
+   "kind": "class",
+   "class": "ct.c"
+  },
+  "WatermarkYuv": {
+   "kind": "class",
+   "class": "ct.g"
+  },
+  "WatermarkAssembler.assemble": {
+   "kind": "method",
+   "class": "com.oplus.ocs.ipu.watermark.masterwatermark.MasterWatermarkAssembler",
+   "name": "assemble",
+   "proto": "(Lct/c;ILjava/lang/Object;ZI)V"
+  },
+  "WatermarkAssembler.drawBg": {
+   "kind": "method",
+   "class": "com.oplus.ocs.ipu.watermark.masterwatermark.MasterWatermarkAssembler",
+   "name": "drawBackground",
+   "proto": "(JJLct/c;I)V"
+  },
+  "WatermarkAssembler.drawOrigin": {
+   "kind": "method",
+   "class": "com.oplus.ocs.ipu.watermark.masterwatermark.MasterWatermarkAssembler",
+   "name": "drawOriginBitmap",
+   "proto": "(JJLct/c;)V"
+  },
+  "WatermarkAssembler.drawBitmaps": {
+   "kind": "method",
+   "class": "com.oplus.ocs.ipu.watermark.masterwatermark.MasterWatermarkAssembler",
+   "name": "drawBitmaps",
+   "proto": "(J[Landroid/graphics/Bitmap;Lct/c;I)V"
+  },
+  "WatermarkAssembler.needUpdateBg": {
+   "kind": "method",
+   "class": "com.oplus.ocs.ipu.watermark.masterwatermark.MasterWatermarkAssembler",
+   "name": "needUpdateTextureBackground",
+   "proto": "(Lct/c;)Z"
+  },
+  "WatermarkBuilder.from": {
+   "kind": "method",
+   "class": "com.oplus.ocs.camera.ipuapi.process.watermark.entity.WatermarkProcessParameter$SysCameraWatermarkBuilder",
+   "name": "from",
+   "proto": "(Lct/g;)Lcom/oplus/ocs/camera/ipuapi/process/watermark/entity/WatermarkProcessParameter$SysCameraWatermarkBuilder;"
+  },
+  "WatermarkElem.processText": {
+   "kind": "method",
+   "class": "com.oplus.ocs.ipu.watermark.masterwatermark.MasterWatermarkElementProcessor",
+   "name": "processText",
+   "proto": "(Landroid/content/Context;Lorg/json/JSONObject;Lcom/oplus/ocs/ipu/watermark/masterwatermark/MasterWatermarkCustomParams;Landroid/view/ViewGroup;ILcom/oplus/ocs/ipu/watermark/masterwatermark/aimasterwatermark/AiWatermarkElementExtInfo;Lorg/json/JSONObject;ZZ)V"
+  },
+  "WatermarkDefer": {
+   "kind": "class",
+   "class": "of.s1"
+  },
+  "WatermarkDefer.parseShot": {
+   "kind": "method",
+   "class": "of.s1",
+   "name": "d",
+   "proto": "(Ljava/util/Map;)Lct/d;"
+  },
+  "WatermarkDefer.addParam": {
+   "kind": "method",
+   "class": "of.s1",
+   "name": "a",
+   "proto": "(Lof/s1$c;Lct/c;Ljava/lang/String;)Landroid/os/Bundle;"
+  },
+  "WatermarkShot": {
+   "kind": "class",
+   "class": "ct.d"
+  },
+  "WatermarkConfig": {
+   "kind": "class",
+   "class": "ct.f"
+  },
+  "WatermarkAppHelper": {
+   "kind": "class",
+   "class": "tl.o0"
+  },
+  "WatermarkAppHelper.gainmap": {
+   "kind": "method",
+   "class": "tl.o0",
+   "name": "t",
+   "proto": "(Lct/c;Ljava/util/Map;Lcom/oplus/camera/device/CameraRequestTag;ILandroid/util/Size;)Lct/c;"
+  },
+  "WatermarkAppHelper.downscale": {
+   "kind": "method",
+   "class": "tl.o0",
+   "name": "d",
+   "proto": "(Lct/c;Lcom/oplus/camera/device/CameraRequestTag;Landroid/util/Size;Landroid/graphics/Bitmap;Z)Lct/c;"
+  },
+  "WatermarkAppHelper.generate": {
+   "kind": "method",
+   "class": "tl.o0",
+   "name": "z",
+   "proto": "(Lcom/oplus/ocs/camera/CameraPictureCallback$CameraPictureResult;Lcom/oplus/camera/device/CameraRequestTag;)Landroid/util/Pair;"
+  },
+  "WatermarkAppHelper.prepare": {
+   "kind": "method",
+   "class": "tl.o0",
+   "name": "r",
+   "proto": "(Lfb/w$h;Lcom/oplus/camera/device/CameraRequestTag;)V"
+  },
+  "WatermarkAppHelper.parseShot": {
+   "kind": "method",
+   "class": "tl.o0",
+   "name": "c",
+   "proto": "(Lcom/oplus/ocs/camera/CameraPictureCallback$CameraPictureResult;)Lct/d;"
+  },
+  "WatermarkAppHelper.scaleHold": {
+   "kind": "method",
+   "class": "tl.o0",
+   "name": "w",
+   "proto": "(Lct/c;Landroid/util/Size;FFZ)V"
+  },
+  "WatermarkAppHelper.updateIso": {
+   "kind": "method",
+   "class": "tl.o0",
+   "name": "a",
+   "proto": "(Lct/d;Lcom/oplus/camera/device/CameraRequestTag;)V"
+  },
+  "WatermarkHd.getThumbBitmap": {
+   "kind": "method",
+   "class": "mb.r0",
+   "name": "a",
+   "proto": "(Landroid/util/Size;Landroid/graphics/Bitmap;IJLjava/lang/String;Lcom/oplus/ocs/camera/ipuapi/process/watermark/entity/WatermarkAddressBean;Lct/d;)Landroid/graphics/Bitmap;"
+  },
+  "WatermarkHd": {
+   "kind": "class",
+   "class": "mb.r0"
+  },
+  "WatermarkHd.scaleHold": {
+   "kind": "method",
+   "class": "mb.r0",
+   "name": "b",
+   "proto": "(Lct/c;Landroid/util/Size;)Lct/c;"
+  },
+  "WatermarkCapture.generate": {
+   "kind": "method",
+   "class": "com.oplus.camera.module.processor.captureprocessor.CaptureProcessor$i",
+   "name": "n",
+   "proto": "(Ljava/util/Map;)Landroid/os/Bundle;"
+  },
+  "ThumbnailProcessor.scaleHold": {
+   "kind": "method",
+   "class": "qm.f1",
+   "name": "t",
+   "proto": "(Lct/c;Landroid/util/Size;Ljava/lang/String;)Lct/c;"
+  },
+  "WatermarkAppHelper.getThumbHold": {
+   "kind": "method",
+   "class": "tl.o0",
+   "name": "i",
+   "proto": "(Landroid/util/Size;ZZIZZLandroid/util/Size;Landroid/graphics/Bitmap;Lqm/f1$a;ZLct/d;Ljava/lang/String;Z)Lct/c;"
+  },
+  "WatermarkHold.styleId": {
+   "kind": "field",
+   "class": "ct.c",
+   "name": "P"
+  },
+  "WatermarkHold.makeupSize": [
+   {
+    "kind": "field",
+    "class": "ct.c",
+    "name": "h",
+    "proto": "I"
+   },
+   {
+    "kind": "field",
+    "class": "ct.c",
+    "name": "i",
+    "proto": "I"
+   }
+  ],
+  "WatermarkHold.makeupStartXY": [
+   {
+    "kind": "field",
+    "class": "ct.c",
+    "name": "j",
+    "proto": "I"
+   },
+   {
+    "kind": "field",
+    "class": "ct.c",
+    "name": "k",
+    "proto": "I"
+   }
+  ],
+  "WatermarkHold.size": {
+   "kind": "field",
+   "class": "ct.c",
+   "name": "l"
+  },
+  "WatermarkHold.bitmapDimArrays": [
+   {
+    "kind": "field",
+    "class": "ct.c",
+    "name": "m",
+    "proto": "[I"
+   },
+   {
+    "kind": "field",
+    "class": "ct.c",
+    "name": "n",
+    "proto": "[I"
+   }
+  ],
+  "WatermarkHold.refArray": {
+   "kind": "field",
+   "class": "ct.c",
+   "name": "c"
+  },
+  "WatermarkHold.borderXYArrays": [
+   {
+    "kind": "field",
+    "class": "ct.c",
+    "name": "A",
+    "proto": "[I"
+   },
+   {
+    "kind": "field",
+    "class": "ct.c",
+    "name": "z",
+    "proto": "[I"
+   }
+  ],
+  "WatermarkHold.mBitmap": {
+   "kind": "field",
+   "class": "ct.c",
+   "name": "o"
+  },
+  "WatermarkHold.finalBitmap": {
+   "kind": "field",
+   "class": "ct.c",
+   "name": "p"
+  },
+  "WatermarkHold.finalBuffer": {
+   "kind": "field",
+   "class": "ct.c",
+   "name": "q"
+  },
+  "WatermarkHold.gainMapBuffer": {
+   "kind": "field",
+   "class": "ct.c",
+   "name": "r"
+  },
+  "WatermarkHold.mYuvInfo": {
+   "kind": "field",
+   "class": "ct.c",
+   "name": "s"
+  },
+  "WatermarkHold.mBitmapList": {
+   "kind": "field",
+   "class": "ct.c",
+   "name": "v"
+  },
+  "WatermarkHold.upperDownBitmapLists": [
+   {
+    "kind": "field",
+    "class": "ct.c",
+    "name": "w",
+    "proto": "[Landroid/graphics/Bitmap;"
+   },
+   {
+    "kind": "field",
+    "class": "ct.c",
+    "name": "x",
+    "proto": "[Landroid/graphics/Bitmap;"
+   }
+  ],
+  "WatermarkHold.yuvBytes": {
+   "kind": "field",
+   "class": "ct.c",
+   "name": "y"
+  },
+  "WatermarkHold.bgType": {
+   "kind": "field",
+   "class": "ct.c",
+   "name": "D"
+  },
+  "WatermarkHold.bgColor": {
+   "kind": "field",
+   "class": "ct.c",
+   "name": "E"
+  },
+  "WatermarkHold.bgPath": {
+   "kind": "field",
+   "class": "ct.c",
+   "name": "F"
+  },
+  "WatermarkHold.watermarkType": {
+   "kind": "field",
+   "class": "ct.c",
+   "name": "N"
+  },
+  "WatermarkYuv.isMode3": {
+   "kind": "method",
+   "class": "ct.g",
+   "name": "a",
+   "proto": "()Z"
+  },
+  "WatermarkYuv.mPictureSize": {
+   "kind": "field",
+   "class": "ct.g",
+   "name": "p"
+  },
+  "WatermarkYuv.mScreenSize": {
+   "kind": "field",
+   "class": "ct.g",
+   "name": "L"
+  },
+  "WatermarkYuv.mOrientation": {
+   "kind": "field",
+   "class": "ct.g",
+   "name": "x"
+  },
+  "WatermarkYuv.mWatermarkMode": {
+   "kind": "field",
+   "class": "ct.g",
+   "name": "y"
+  },
+  "WatermarkYuv.mImageRatioType": {
+   "kind": "field",
+   "class": "ct.g",
+   "name": "v"
+  },
+  "WatermarkYuv.mDeviceSeries": {
+   "kind": "field",
+   "class": "ct.g",
+   "name": "z"
+  },
+  "WatermarkYuv.marketName": {
+   "kind": "field",
+   "class": "ct.g",
+   "name": "A"
+  },
+  "WatermarkYuv.enMarketName": {
+   "kind": "field",
+   "class": "ct.g",
+   "name": "B"
+  },
+  "WatermarkYuv.mWatermarkUserConfigure": {
+   "kind": "field",
+   "class": "ct.g",
+   "name": "C"
+  },
+  "WatermarkYuv.scaleRatio": {
+   "kind": "field",
+   "class": "ct.g",
+   "name": "M"
+  },
+  "WatermarkYuv.is10BitEnable": {
+   "kind": "field",
+   "class": "ct.g",
+   "name": "n"
+  },
+  "WatermarkYuv.isFromVisual": {
+   "kind": "field",
+   "class": "ct.g",
+   "name": "a"
+  },
+  "WatermarkYuv.jsonObject": {
+   "kind": "field",
+   "class": "ct.g",
+   "name": "z0"
+  },
+  "WatermarkYuv.extBundle": {
+   "kind": "field",
+   "class": "ct.g",
+   "name": "O0"
+  },
+  "WatermarkConfig.mShotInfo": {
+   "kind": "field",
+   "class": "ct.f",
+   "name": "b"
+  },
+  "WatermarkConfig.mWatermarkTime": {
+   "kind": "field",
+   "class": "ct.f",
+   "name": "f"
+  },
+  "WatermarkConfig.address": {
+   "kind": "field",
+   "class": "ct.f",
+   "name": "h"
+  },
+  "WatermarkAddress": {
+   "kind": "class",
+   "class": "ws.a"
+  },
+  "WatermarkShot.updateFocal": {
+   "kind": "method",
+   "class": "im.m",
+   "name": "rh",
+   "proto": "(Lct/d;Lcom/oplus/camera/device/CameraRequestTag;)V"
+  },
+  "WatermarkShot.mIso": {
+   "kind": "field",
+   "class": "ct.d",
+   "name": "d"
+  },
+  "WatermarkShot.mFocalLength": {
+   "kind": "field",
+   "class": "ct.d",
+   "name": "b"
+  },
+  "WatermarkAssembler.getTextureBg": {
+   "kind": "method",
+   "class": "com.oplus.ocs.ipu.watermark.masterwatermark.MasterWatermarkAssembler",
+   "name": "getTextureBackgroundForLivePhoto",
+   "proto": "(Lct/c;)Landroid/graphics/Bitmap;"
+  },
+  "WatermarkElem.dp2Pixel": {
+   "kind": "method",
+   "class": "com.oplus.ocs.ipu.watermark.masterwatermark.MasterWatermarkElementProcessor",
+   "name": "dp2Pixel",
+   "proto": "(Lct/g;DI)I"
+  },
+  "WatermarkBase": {
+   "kind": "class",
+   "class": "fl.j"
+  },
+  "WatermarkBase.addParam": {
+   "kind": "method",
+   "class": "fl.j",
+   "name": "h",
+   "proto": "(ZLandroid/app/Activity;Lcom/oplus/camera/device/CameraRequestTag;ZLandroid/util/Size;ZZZLct/c;Z[Landroid/util/Size;J)Landroid/os/Bundle;"
+  },
+  "LivePhotoWatermark": {
+   "kind": "class",
+   "class": "kh.n4"
+  },
+  "LivePhotoWatermark.update": {
+   "kind": "method",
+   "class": "kh.n4",
+   "name": "b",
+   "proto": "(Lcom/oplus/camera/common/gl/z0;Lcom/oplus/camera/feature/livephoto/data/ImageData;)V"
+  },
+  "LivePhotoWatermark.renderLayers": {
+   "kind": "method",
+   "class": "kh.n4",
+   "name": "g",
+   "proto": "(Lcom/oplus/camera/common/gl/z0;ZZ)V"
+  },
+  "LivePhotoWatermark.uploadBitmaps": {
+   "kind": "method",
+   "class": "kh.n4",
+   "name": "a",
+   "proto": "([Landroid/graphics/Bitmap;IZ)I"
+  },
+  "GrEffect": {
+   "kind": "class",
+   "class": "o9.b"
+  },
+  "GrEffect.table": {
+   "kind": "method",
+   "class": "o9.b",
+   "name": "a",
+   "proto": "()Lo9/b$a;"
+  },
+  "GrEffectTable": {
+   "kind": "class",
+   "class": "o9.b$a"
+  },
+  "GrEffectTableBase": {
+   "kind": "class",
+   "class": "dx.a"
+  },
+  "GrEffectTable.buffer": {
+   "kind": "method",
+   "class": "dx.a",
+   "name": "b",
+   "proto": "()Ljava/nio/ByteBuffer;"
+  },
+  "CaptureParams.effectMenu": {
+   "kind": "field",
+   "class": "if.o",
+   "name": "B0"
+  },
+  "EffectMenuBase.expanded": {
+   "kind": "method",
+   "class": "lf.e",
+   "name": "isExpanded",
+   "proto": "()Z"
+  },
+  "ProPanel.isAuto": {
+   "kind": "method",
+   "class": "gf.e0",
+   "name": "r",
+   "proto": "(I)Z"
+  },
+  "ProPanel.sync": {
+   "kind": "method",
+   "class": "gf.e0",
+   "name": "s",
+   "proto": "()V"
+  },
+  "ProControl.value": {
+   "kind": "method",
+   "class": "gf.i",
+   "name": "getItemValue",
+   "proto": "()Ljava/lang/String;"
+  },
+  "ProControl": {
+   "kind": "class",
+   "class": "gf.i"
+  },
+  "ProControl.valueIndex": {
+   "kind": "method",
+   "class": "gf.i",
+   "name": "getItemValueIndex",
+   "proto": "()I"
+  },
+  "ProPanel.refresh": {
+   "kind": "method",
+   "class": "gf.e0",
+   "name": "U",
+   "proto": "()V"
+  },
+  "ProPanel.controls": {
+   "kind": "field",
+   "class": "gf.e0",
+   "name": "b"
+  },
+  "EffectData.findDuplicate": {
+   "kind": "method",
+   "class": "ff.b",
+   "name": "g",
+   "proto": "(Lq9/a;)I"
+  },
+  "EffectData.isDuplicate": {
+   "kind": "method",
+   "class": "ff.b",
+   "name": "m",
+   "proto": "(Lq9/a;)Z"
+  },
+  "CaptureParams.effectsModified": {
+   "kind": "method",
+   "class": "if.o",
+   "name": "Z2",
+   "proto": "()Z"
+  },
+  "EffectData.savePreset": {
+   "kind": "method",
+   "class": "ff.b",
+   "name": "q",
+   "proto": "(Ljava/lang/String;)Lcom/oplus/camera/feature/captureparam/preset/PresetDataRepository$b;"
+  },
+  "PresetRecord.equals": {
+   "kind": "method",
+   "class": "q9.a",
+   "name": "c",
+   "proto": "(Lq9/a;)Z"
+  },
+  "PresetUi.dialogInternal": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.captureparam.preset.g",
+   "name": "s",
+   "proto": "(ILq9/a;)V"
+  },
+  "PresetUi": {
+   "kind": "class",
+   "class": "com.oplus.camera.feature.captureparam.preset.g"
+  },
+  "PresetUi.showInput": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.captureparam.preset.g",
+   "name": "r",
+   "proto": "(ILq9/a;)V"
+  },
+  "PresetUi.dialog": {
+   "kind": "field",
+   "class": "com.oplus.camera.feature.captureparam.preset.g",
+   "name": "f"
+  },
+  "PresetUi.activity": {
+   "kind": "field",
+   "class": "com.oplus.camera.feature.captureparam.preset.g",
+   "name": "b"
+  },
+  "PresetUi.data": {
+   "kind": "field",
+   "class": "com.oplus.camera.feature.captureparam.preset.g",
+   "name": "k"
+  },
+  "PresetRecord.key": {
+   "kind": "field",
+   "class": "q9.a",
+   "name": "a"
+  },
+  "PresetSaveResult": {
+   "kind": "class",
+   "class": "com.oplus.camera.feature.captureparam.preset.PresetDataRepository$b"
+  },
+  "PresetSaveResult.status": {
+   "kind": "field",
+   "class": "com.oplus.camera.feature.captureparam.preset.PresetDataRepository$b",
+   "name": "a"
+  },
+  "CaptureParams.refreshEffectEntry": {
+   "kind": "method",
+   "class": "if.o",
+   "name": "S3",
+   "proto": "()V"
+  },
+  "FeatureKey": {
+   "kind": "class",
+   "class": "com.oplus.camera.eg$b"
+  },
+  "GrSupport.isGrMode": {
+   "kind": "method",
+   "class": "ma.t0",
+   "name": "x",
+   "proto": "()Z"
+  },
+  "Mode.effectEntry": {
+   "kind": "method",
+   "class": "com.oplus.camera.module.BaseMode",
+   "name": "Ni",
+   "proto": "()Z"
+  },
+  "PalettePreview.flag": {
+   "kind": "field",
+   "class": "sg.g",
+   "name": "f"
+  },
+  "FilterBeans.typeList": {
+   "kind": "method",
+   "class": "dg.c",
+   "name": "o",
+   "proto": "(Ldh/a;Ljava/lang/String;Z)Ljava/util/List;"
+  },
+  "FilterPresenter.typesFor": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "A3",
+   "proto": "(Z)Ljava/util/List;"
+  },
+  "FilterPresenter.types": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "z3",
+   "proto": "()Ljava/util/List;"
+  },
+  "FilterPresenter.styleCount": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "C3",
+   "proto": "()I"
+  },
+  "FilterBeans.currentIndex": {
+   "kind": "method",
+   "class": "dg.c",
+   "name": "e",
+   "proto": "(Ldh/a;Ljava/lang/String;Z)I"
+  },
+  "FilterPresenter.currentIndex": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "g3",
+   "proto": "()I"
+  },
+  "ModeSwitch.keys": [
+   {
+    "kind": "field",
+    "class": "r9.d",
+    "name": "r4",
+    "proto": "Lcom/oplus/camera/data/DataKey;"
+   },
+   {
+    "kind": "field",
+    "class": "r9.e",
+    "name": "M",
+    "proto": "Lcom/oplus/camera/data/DataKey;"
+   },
+   {
+    "kind": "field",
+    "class": "r9.e",
+    "name": "O",
+    "proto": "Lcom/oplus/camera/data/DataKey;"
+   },
+   {
+    "kind": "field",
+    "class": "r9.e",
+    "name": "P",
+    "proto": "Lcom/oplus/camera/data/DataKey;"
+   }
+  ],
+  "SoundPlayer.unsilence": {
+   "kind": "method",
+   "class": "pq.i",
+   "name": "s",
+   "proto": "(J)V"
+  },
+  "Lut3d.mode": {
+   "kind": "field",
+   "class": "com.oplus.camera.common.utils.Lut3dDataManager",
+   "name": "R"
+  },
+  "ZoomBase.fadeLabels": {
+   "kind": "method",
+   "class": "xa.q",
+   "name": "b",
+   "proto": "()V"
+  },
+  "XpanMode": {
+   "kind": "class",
+   "class": "im.b4"
+  },
+  "ScaleBar.select": {
+   "kind": "method",
+   "class": "com.oplus.camera.coui.seekbar.HSScaleBar",
+   "name": "N",
+   "proto": "(IZ)V"
+  },
+  "ScaleBar.scrollTo": {
+   "kind": "method",
+   "class": "com.oplus.camera.coui.seekbar.HSScaleBar",
+   "name": "I",
+   "proto": "(I)V"
+  },
+  "FilterStripCallback": {
+   "kind": "class",
+   "class": "com.oplus.camera.feature.filter.view.FilterEffectMenu$h"
+  },
+  "FilterStripCallback.select": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.filter.view.FilterEffectMenu$h",
+   "name": "c",
+   "proto": "(IZ)V"
+  },
+  "FilterMenuListener.inRange": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.filter.view.FilterEffectMenu$g",
+   "name": "m0",
+   "proto": "(I)Z"
+  },
+  "FilterMenuListener.select": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.filter.view.FilterEffectMenu$g",
+   "name": "l0",
+   "proto": "(IZ)V"
+  },
+  "FilterStripHost.inRange": {
+   "kind": "method",
+   "class": "gg.j",
+   "name": "m0",
+   "proto": "(I)Z"
+  },
+  "FilterStripHost.select": {
+   "kind": "method",
+   "class": "gg.j",
+   "name": "l0",
+   "proto": "(IZ)V"
+  },
+  "FilterPresenter.menus": {
+   "kind": "field",
+   "class": "eg.x",
+   "name": "P"
+  },
+  "FilterMenuHolder": {
+   "kind": "class",
+   "class": "gg.i"
+  },
+  "FilterMenuHolder.menu": {
+   "kind": "method",
+   "class": "gg.i",
+   "name": "c",
+   "proto": "()Lcom/oplus/camera/feature/filter/view/FilterEffectMenu;"
+  },
+  "FilterMenuHolder.title": {
+   "kind": "method",
+   "class": "gg.i",
+   "name": "k",
+   "proto": "(Ljava/lang/String;)V"
+  },
+  "FilterPresenter.styleMode": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "T3",
+   "proto": "()Z"
+  },
+  "FilterPresenter.styleTarget": {
+   "kind": "field",
+   "class": "eg.x",
+   "name": "y1"
+  },
+  "FilterPresenter.paletteList": {
+   "kind": "field",
+   "class": "eg.x",
+   "name": "N0"
+  },
+  "FilterPresenter.applyFilter": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "C2",
+   "proto": "(I)V"
+  },
+  "FilterPresenter.styleCurrent": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "m3",
+   "proto": "()I"
+  },
+  "FilterPresenter.styleFilter": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "l3",
+   "proto": "()I"
+  },
+  "FilterPresenter.syncPalette": {
+   "kind": "method",
+   "class": "eg.x",
+   "name": "E2",
+   "proto": "()V"
+  },
+  "WatermarkDefer.generate": {
+   "kind": "method",
+   "class": "of.s1",
+   "name": "f",
+   "proto": "(Lct/d;Landroid/util/Size;Ljava/util/Map;Ljava/lang/String;)Landroid/os/Bundle;"
+  },
+  "ThumbnailProcessor.getThumb": {
+   "kind": "method",
+   "class": "qm.f1",
+   "name": "s",
+   "proto": "(Lqm/f1$a;Landroid/graphics/Bitmap;Ljava/lang/String;ILct/d;)Landroid/graphics/Bitmap;"
+  },
+  "WatermarkShot.mAperture": {
+   "kind": "field",
+   "class": "ct.d",
+   "name": "e"
+  },
+  "WatermarkShot.mExposureTime": {
+   "kind": "field",
+   "class": "ct.d",
+   "name": "a"
+  },
+  "GrStylePanel.effect": {
+   "kind": "method",
+   "class": "lf.e",
+   "name": "r",
+   "proto": "()Lo9/b;"
+  },
+  "Zoom.fadeLabels": {
+   "kind": "method",
+   "class": "com.oplus.camera.feature.zoom.view.ZoomSeekBar",
+   "name": "b",
+   "proto": "()V"
+  }
+ },
+ "gallery": {
+  "ResourceUtils.drawableArray": {
+   "kind": "method",
+   "class": "com.oplus.gallery.foundation.util.systemcore.ResourceUtils",
+   "name": "c",
+   "proto": "(Landroid/content/Context;I)[I"
+  },
+  "MasterSection.seriesTitle": {
+   "kind": "method",
+   "class": "com.oplus.gallery.photoeditor.editingvvm.watermarkmaster.WatermarkMasterSection",
+   "name": "p0",
+   "proto": "(Ljava/lang/String;Z)V"
+  },
+  "CameraSection.styleAdapter": {
+   "kind": "method",
+   "class": "com.oplus.gallery.photoeditor.editingvvm.watermarkCamera.WatermarkCameraSection",
+   "name": "D0",
+   "proto": "(Lcom/oplus/gallery/photoeditor/editingvvm/watermarkCamera/WatermarkCameraSection;IZI)Lcom/oplus/gallery/photoeditor/editingvvm/watermarkmaster/adapter/WatermarkMasterStyleAdapter;"
+  },
+  "Personalized.previewPhoto": {
+   "kind": "method",
+   "class": "com.oplus.aiunit.vision.c7p0",
+   "name": "invoke",
+   "proto": "()Ljava/lang/Object;"
+  },
+  "CameraSection.styleAdapterOf": {
+   "kind": "method",
+   "class": "com.oplus.gallery.photoeditor.editingvvm.watermarkCamera.WatermarkCameraSection",
+   "name": "E0",
+   "proto": "(Ljava/lang/String;)Lcom/oplus/gallery/photoeditor/editingvvm/watermarkmaster/adapter/WatermarkMasterStyleAdapter;"
+  },
+  "StyleProvider.query": {
+   "kind": "method",
+   "class": "com.oplus.aiunit.vision.uzo0",
+   "name": "a",
+   "proto": "([Ljava/lang/Object;)Ljava/lang/Object;"
+  },
+  "MasterSection.setSeriesTitle": {
+   "kind": "method",
+   "class": "com.oplus.gallery.photoeditor.editingvvm.watermarkmaster.WatermarkMasterSection",
+   "name": "W0",
+   "proto": "(II)V"
+  },
+  "FilterRecoverGate": {
+   "kind": "method",
+   "class": "com.oplus.aiunit.vision.k4n",
+   "name": "a",
+   "proto": "(Lcom/oplus/aiunit/vision/i6n;)Z"
+  },
+  "ColorPaletteMode": {
+   "kind": "method",
+   "class": "com.oplus.aiunit.vision.ood",
+   "name": "b",
+   "proto": "()Z"
+  },
+  "ColorPaletteMode.lazy": {
+   "kind": "field",
+   "class": "com.oplus.aiunit.vision.ood",
+   "name": "d"
+  },
+  "Config.getBoolean": {
+   "kind": "method",
+   "class": "com.oplus.aiunit.vision.b8e",
+   "name": "b",
+   "proto": "(Ljava/lang/String;ZZ)Z"
+  },
+  "Config.getInt": {
+   "kind": "method",
+   "class": "com.oplus.aiunit.vision.b8e",
+   "name": "d",
+   "proto": "(Ljava/lang/String;I)I"
+  },
+  "ExportOliveTask.run": {
+   "kind": "method",
+   "class": "com.oplus.aiunit.vision.fkk",
+   "name": "j",
+   "proto": "()V"
+  },
+  "ExportOliveTask": {
+   "kind": "class",
+   "class": "com.oplus.aiunit.vision.fkk"
+  },
+  "ExportOliveTask.setStop": {
+   "kind": "method",
+   "class": "com.oplus.aiunit.vision.fkk",
+   "name": "f",
+   "proto": "(Z)V"
+  },
+  "ExportOliveTask.isMenuExport": {
+   "kind": "field",
+   "class": "com.oplus.aiunit.vision.fkk",
+   "name": "k"
+  },
+  "OliveExportLimit.maxMs": {
+   "kind": "method",
+   "class": "com.oplus.aiunit.vision.tjk",
+   "name": "b",
+   "proto": "()J"
+  },
+  "TopActionbarSection.oliveDescription": {
+   "kind": "method",
+   "class": "com.oplus.aiunit.vision.eol0",
+   "name": "p",
+   "proto": "()Ljava/lang/String;"
+  },
+  "CameraInfo.doubleSelect": {
+   "kind": "method",
+   "class": "com.oplus.aiunit.vision.evo0",
+   "name": "b",
+   "proto": "()Z"
+  },
+  "AssetStyleSource": {
+   "kind": "class",
+   "class": "com.oplus.aiunit.vision.xa6"
+  },
+  "AssetStyleSource.open": {
+   "kind": "method",
+   "class": "com.oplus.aiunit.vision.xa6",
+   "name": "getInputStream",
+   "proto": "()Ljava/io/InputStream;"
+  },
+  "StyleSource": {
+   "kind": "class",
+   "class": "com.oplus.aiunit.vision.lap0"
+  },
+  "AssetStyleSource.name": {
+   "kind": "field",
+   "class": "com.oplus.aiunit.vision.xa6",
+   "name": "b"
+  },
+  "StyleLoader.resolve": {
+   "kind": "method",
+   "class": "com.oplus.gallery.framework.abilities.watermarkmaster.d",
+   "name": "h",
+   "proto": "(Lcom/oplus/aiunit/vision/lap0;)Lcom/oplus/aiunit/vision/lap0;"
+  },
+  "Section.refreshStyles": {
+   "kind": "method",
+   "class": "com.oplus.gallery.photoeditor.editingvvm.watermarkCamera.WatermarkCameraSection",
+   "name": "Y0",
+   "proto": "()V"
+  },
+  "Section.backButtonSetup": {
+   "kind": "method",
+   "class": "com.oplus.gallery.photoeditor.editingvvm.watermarkCamera.WatermarkCameraSection",
+   "name": "K0",
+   "proto": "(Z)V"
+  },
+  "Section.segmentSetup": {
+   "kind": "method",
+   "class": "com.oplus.gallery.photoeditor.editingvvm.watermarkCamera.WatermarkCameraSection",
+   "name": "L0",
+   "proto": "()V"
+  },
+  "Section.onCreate": {
+   "kind": "method",
+   "class": "com.oplus.gallery.photoeditor.editingvvm.watermarkCamera.WatermarkCameraSection",
+   "name": "onCreate",
+   "proto": "()V"
+  },
+  "Section.cameraStyles": {
+   "kind": "method",
+   "class": "com.oplus.gallery.photoeditor.editingvvm.watermarkCamera.WatermarkCameraSection",
+   "name": "Q0",
+   "proto": "()Z"
+  },
+  "Editing.context": {
+   "kind": "field",
+   "class": "com.oplus.gallery.photoeditor.editingvvm.BaseEditingSection",
+   "name": "g"
+  },
+  "Personalized.setup": {
+   "kind": "method",
+   "class": "com.oplus.gallery.photoeditor.editingvvm.watermarkpersonalized.WatermarkPersonalizedEditSection",
+   "name": "n0",
+   "proto": "(Lcom/oplus/aiunit/vision/e6p0;)V"
+  },
+  "Personalized.style": {
+   "kind": "field",
+   "class": "com.oplus.gallery.photoeditor.editingvvm.watermarkpersonalized.WatermarkPersonalizedEditSection",
+   "name": "i1"
+  },
+  "Personalized.labels": {
+   "kind": "field",
+   "class": "com.oplus.gallery.photoeditor.editingvvm.watermarkpersonalized.WatermarkPersonalizedEditSection",
+   "name": "a1"
+  },
+  "SortSize.clause": {
+   "kind": "method",
+   "class": "com.oplus.aiunit.vision.es4",
+   "name": "a",
+   "proto": "(IZ)Ljava/lang/String;"
+  },
+  "Extend.parse": {
+   "kind": "method",
+   "class": "com.oplus.aiunit.vision.m8p0",
+   "name": "e",
+   "proto": "(Ljava/util/Map;Lcom/oplus/aiunit/vision/hcw;ILandroid/util/Size;)Lkotlin/Pair;"
+  },
+  "Brand.isRealme": {
+   "kind": "method",
+   "class": "com.oplus.aiunit.vision.ouo0",
+   "name": "e",
+   "proto": "(Lcom/oplus/aiunit/vision/ppo0;Landroid/content/Context;)Z"
+  },
+  "WatermarkInfo": {
+   "kind": "class",
+   "class": "com.oplus.aiunit.vision.duo0"
+  },
+  "RealmeWatermarkInfo": {
+   "kind": "class",
+   "class": "com.oplus.aiunit.vision.mba0"
+  },
+  "WatermarkContent": {
+   "kind": "class",
+   "class": "com.oplus.aiunit.vision.ppo0"
+  },
+  "StyleData.source": {
+   "kind": "method",
+   "class": "com.oplus.gallery.framework.abilities.watermark.util.WatermarkStyleDataProcessor",
+   "name": "f",
+   "proto": "(Ljava/lang/String;)Lcom/oplus/aiunit/vision/lap0;"
+  },
+  "Editing.container": {
+   "kind": "field",
+   "class": "com.oplus.gallery.photoeditor.editingvvm.BaseEditingSection",
+   "name": "d"
+  },
+  "StyleAdapter": {
+   "kind": "class",
+   "class": "com.oplus.gallery.photoeditor.editingvvm.watermarkmaster.adapter.WatermarkMasterStyleAdapter"
+  },
+  "StyleAdapter.bind": {
+   "kind": "method",
+   "class": "com.oplus.gallery.photoeditor.editingvvm.watermarkmaster.adapter.WatermarkMasterStyleAdapter",
+   "name": "m",
+   "proto": "(Lcom/oplus/gallery/business_lib/template/editor/adapter/BaseRecycleViewHolder;ILcom/oplus/aiunit/vision/yw7;)V"
+  },
+  "StyleAdapter.editEntry": {
+   "kind": "method",
+   "class": "com.oplus.gallery.photoeditor.editingvvm.watermarkmaster.adapter.WatermarkMasterStyleAdapter",
+   "name": "J",
+   "proto": "(Landroid/widget/ImageView;ILcom/oplus/aiunit/vision/cap0;)V"
+  },
+  "StyleAdapter.itemClick": {
+   "kind": "method",
+   "class": "com.oplus.gallery.photoeditor.editingvvm.watermarkmaster.adapter.WatermarkMasterStyleAdapter",
+   "name": "w",
+   "proto": "(IILandroid/view/View;)V"
+  }
+ }
+}
